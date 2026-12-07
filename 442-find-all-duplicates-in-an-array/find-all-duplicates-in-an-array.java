@@ -17,9 +17,9 @@ class Solution {
         }
 
             ArrayList<Integer> ans = new ArrayList<>();
-            for (int j = 0 ; j < nums.length ; j++ ){
-                if(nums[j] != j+1){
-                    ans.add(nums[j]);
+            for (int index = 0 ; index < nums.length ; index++ ){
+                if(nums[index] != index+1){
+                    ans.add(nums[index]);
                 }
             }
 
