@@ -16,7 +16,7 @@ class Solution {
                 return new int[] {nums[index], index+1} ; 
             }
         }
-        return new int[] { -1, -1 };
+        return new int[] {0,0};
     }
     void swap ( int[]nums , int first , int second){
         int temp = nums[first];
